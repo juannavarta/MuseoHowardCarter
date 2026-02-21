@@ -1,0 +1,113 @@
+/*Layout Formulario*/
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form {
+    width: 100%;
+    max-width: 50rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form input {
+    width: 100%;
+    min-height: 2.5rem;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+/*Estilos Formulario*/
+
+label {
+    font-family: inherit;
+    font-size: 2rem;
+}
+
+.form {
+    background-color: var(--fondo-claro);
+    transition: all 0.3s ease;
+    color: var(--texto-ppal-body);
+}
+
+.form:hover {
+    box-shadow: 0 4px 12px black;
+}
+
+.form input {
+    border-radius: 8px;
+    border: none;
+}
+
+.form input:focus{
+    box-shadow: 2px 4px 12px var(--accent);
+    outline: 2px solid white;
+}
+
+.form .btn {
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--accent);
+    color: inherit;
+    font-size: 1.6rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.form .btn:hover {
+    background-color: color-mix(in srgb, var(--accent) 85%, black);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.form .btn:active {
+    transform: translateY(0);
+}
+
+select {
+    border-radius: 8px;
+    border: none;
+    min-height: 2.5rem;
+    width: 100%;
+    font-size: 1.6rem;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+select option {
+    font-size: 1.4rem;
+    font-family: inherit;
+}
+
+.form small {
+    color: var(--texto-error);
+    font-size: 1.2rem;
+    font-family: inherit;
+    margin-top: 0.5rem;
+    display: block;
+    text-align: center;
+}
+
+#precioExpo {
+    font-size: 1.6rem;
+    font-family: inherit;
+    margin-left: 1rem;
+    display: inline-block;
+    
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendá Una Visita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="res\icon\fosil.png">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/header-footer.css">
+    <link rel="stylesheet" href="styles/visitas.css">
+    <link rel="stylesheet" href="styles/forms.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <script src="/scripts/agregar_acomp.js" defer></script>
+    <script src="/scripts/validacion_form.js" defer></script>
+    <script src="scripts/darPrecio.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <a href="home.html" class="logo">
+                <img src="res/icon/fosil.png" alt="MuseoCSNat">
+            <h1 class="titulo-principal">Museo de Ciencias Naturales</h1>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="expos.html">Exposiciones</a></li>
+                <li><a href="visitas.html">Visitas</a></li>
+                <li><a href="guias.html">Guías</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="tituloVisitas">
+            <img src="res/icon/agenda.png" alt="">
+            <h1>Agendá una visita guiada</h1>
+            <img src="res/icon/agenda.png" alt="">
+        </div>
+        <div class="formulario">
+            <form class="form" id="form-visitas">
+                <div id="visitante">
+                    <h2>Visitante</h2>
+                    <div class="form-group">
+                        <label for="selector-expo">Exposición</label>
+                        <p id="precioExpo">Precio: $</p>
+                        <select name="selector-expo" id="selector-expo">
+                            <option value="0">Elija una exposición</option>
+                            <option value="1">Paleontología</option>
+                            <option value="2">Biodiversidad</option>
+                            <option value="3">Astronomía</option>
+                            <option value="4">Historia Antigua</option>
+                            <option value="5">Mineralogía</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="fechaReserva">Fecha de Reserva</label>
+                        <input class="fechaReserva" type="date" name="fechaReserva" id="fechaReserva">
+                    </div>
+                    <div class="form-group">
+                        <label for="nombreVis">Nombre</label>
+                        <input class="nombre" type="text" name="nombreVis" id="nombreVis" placeholder="ej. Juan Bautista">
+                    </div>
+                    <div class="form-group">
+                        <label for="apellidoVis">Apellido</label>
+                        <input class="apellido" type="text" name="apellidoVis" id="apellidoVis" placeholder="ej. Navarta Suárez">
+                    </div>
+                    <div class="form-group">
+                        <label for="dniVis">DNI</label>
+                        <input class="dni" type="text" name="dniVis" id="dniVis" inputmode="numeric" pattern="[0-9]+" placeholder="ej. 43839021">
+                    </div>
+                    <div class="form-group">
+                        <label for="fechaNacVis">Fecha de Nacimiento</label>
+                        <input class="fechaNacimiento" type="date" name="fechaNacVis" id="fechaNacVis">
+                    </div>
+                    <div class="form-group">
+                        <label for="telVis">Teléfono</label>
+                        <input class="telefono" type="text" name="telVis" id="telVis" placeholder="ej. 2644698699">
+                    </div>
+                    <div class="form-group">
+                        <label for="correoVis">Correo</label>
+                        <input class="correo" type="email" name="correoVis" id="correoVis" placeholder="ej. juannavarta000@gmail.com">
+                    </div>
+                </div>
+                <div id="acompanantes">
+                    <!--Acá se agregan acompañantes-->
+                </div>
+                <div class="botones">
+                    <button class="btn" type="button" id="btn-add">Añadir Acompañante</button>
+                    <button class="btn" type="submit">Reservar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="info-footer">
+            <h3><img src="/res/icon/marcador-de-mapa.png" alt="Ubi"> <a href="https://maps.app.goo.gl/pwMvFBndtvMgtWpX7">Av. España Nte. 406, J5400 DNQ, San Juan</a></h3>
+            <h3><img src="res/icon/whatsapp.png" alt="whatsapp"><a href="https://wa.me/5492644698699" target="_blank"> Nuestro Whatsapp</a></h3>
+            <h3><img src="res/icon/instagram.png" alt="instagram"><a href="https://www.instagram.com/juannavarta/" target="_blank"> Nuestro Instagram</a></h3>
+            <p>Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>

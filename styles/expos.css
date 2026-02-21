@@ -1,0 +1,80 @@
+.tituloExpos {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.expos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card {
+    justify-content: center;
+    width: 70%;
+    gap: 5rem;
+}
+
+.card img {
+    width: 30%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.card-text {
+    width: 50%;
+    text-align: center;
+}
+
+.card-text h2 {
+    margin-bottom: 3rem;
+}
+
+.card-paleo {
+    --card-accent: var(--paleo);
+    --card-shadow: color-mix(in srgb, var(--paleo) 100%, transparent);
+}
+
+.card-paleo .card-text h2 {
+    text-decoration: underline var(--paleo) 0.3rem;
+}
+
+.card-bio {
+    --card-accent: var(--bio);
+    --card-shadow: color-mix(in srgb, var(--bio) 100%, transparent);
+}
+
+.card-bio .card-text h2 {
+    text-decoration: underline var(--bio) 0.3rem;
+}
+
+.card-astro {
+    --card-accent: var(--astro);
+    --card-shadow: color-mix(in srgb, var(--astro) 100%, transparent);
+}
+
+.card-astro .card-text h2 {
+    text-decoration: underline var(--astro) 0.3rem;
+}
+
+.card-historia {
+    --card-accent: var(--historia);
+    --card-shadow: color-mix(in srgb, var(--historia) 100%, transparent);
+}
+
+.card-historia .card-text h2 {
+    text-decoration: underline var(--historia) 0.3rem;
+}
+
+.card-minerales {
+    --card-accent: var(--minerales);
+    --card-shadow: color-mix(in srgb, var(--minerales) 100%, transparent);
+}
+
+.card-minerales .card-text h2 {
+    text-decoration: underline var(--minerales) 0.3rem;
+}

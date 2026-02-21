@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Guía</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="res\icon\fosil.png">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/header-footer.css">
+    <link rel="stylesheet" href="styles/guias.css">
+    <link rel="stylesheet" href="styles/forms.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <script src="/scripts/validacion_form.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <a href="home.html" class="logo">
+                <img src="res/icon/fosil.png" alt="MuseoCSNat">
+            <h1 class="titulo-principal">Museo de Ciencias Naturales</h1>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="expos.html">Exposiciones</a></li>
+                <li><a href="Visitas.html">Visitas</a></li>
+                <li><a href="guias.html">Guías</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="tituloGuias">
+            <img src="res/icon/administrador.png" alt="">
+            <h1>Da de alta a un nuevo guía</h1>
+            <img src="res/icon/administrador.png" alt="">
+        </div>
+        <div class="formulario">
+            <form class="form" id="form-guia">
+                <div id="guia">
+                    <div class="form-group">
+                        <label for="nombreGuia">Nombre</label>
+                        <input class="nombre" type="text" name="nombreGuia" id="nombreGuia" placeholder="ej. Juan Bautista">
+                    </div>
+                    <div class="form-group">
+                        <label for="apellidoGuia">Apellido</label>
+                        <input class="apellido" type="text" name="apellidoGuia" id="apellidoGuia" placeholder="ej. Navarta Suárez">
+                    </div>
+                    <div class="form-group">
+                        <label for="dniGuia">DNI</label>
+                        <input class="dni" type="text" name="dniGuia" id="dniGuia" placeholder="ej. 43839021">
+                    </div>
+                    <div class="form-group">
+                        <label for="correoGuia">Correo</label>
+                        <input class="correo" type="email" name="correoGuia" id="correoGuia" placeholder="ej. juannavarta000@gmail.com">
+                    </div>
+                </div>
+                <div class="botones">
+                    <button class="btn" type="submit">Dar de Alta</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="info-footer">
+            <h3><img src="/res/icon/marcador-de-mapa.png" alt="Ubi"> <a href="https://maps.app.goo.gl/pwMvFBndtvMgtWpX7">Av. España Nte. 406, J5400 DNQ, San Juan</a></h3>
+            <h3><img src="res/icon/whatsapp.png" alt="whatsapp"><a href="https://wa.me/5492644698699" target="_blank"> Nuestro Whatsapp</a></h3>
+            <h3><img src="res/icon/instagram.png" alt="instagram"><a href="https://www.instagram.com/juannavarta/" target="_blank"> Nuestro Instagram</a></h3>
+            <p>Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>

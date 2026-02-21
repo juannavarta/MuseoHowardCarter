@@ -1,0 +1,54 @@
+@media (max-width: 768px) {
+
+    .main-nav ul {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .titulo-principal {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* .hero .hero-text {
+        display: none;
+    } */
+
+    .card {
+        flex-direction: column;
+        width: 90%;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .card img {
+        width: 30%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .card-text {
+        width: 100%;
+    }
+
+    .tituloVisitas h1, .tituloGuias h1, .tituloExpos h1 {
+        font-size: 3rem;
+    }
+
+    .tituloVisitas img, .tituloGuias img, .tituloExpos img {
+        display: none;
+    }
+
+}

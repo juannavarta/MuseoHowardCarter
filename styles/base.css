@@ -1,0 +1,82 @@
+:root{
+    --fondo-body: #1C1F26;
+    --texto-ppal-body: #E9ECEF;
+    --texto-sec-body: #ADB5BD;
+    --texto-error: #C92A2A;
+    --fondo-claro: #242833;
+    --paleo: #8B5E3C;
+    --bio: #2E8B57;
+    --astro: #466094;
+    --historia: #C2A878;
+    --minerales: #6C757D;
+    --accent: #A47148;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--fondo-body);
+    color: var(--texto-ppal-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 2.8rem;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+p, a {
+    font-size: 1.6rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:visited {
+    color: inherit;
+}
+
+.card {
+    --card-accent: #A47148;
+    --card-shadow: rgba(164, 113, 72, 0.4);
+
+    display: flex;
+    font-size: 1.6rem;
+    background-color: var(--fondo-claro);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin: 1.5rem;
+    border-left: 4px solid var(--card-accent);
+    border-right: 4px solid var(--card-accent);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 15px var(--card-shadow);
+}
